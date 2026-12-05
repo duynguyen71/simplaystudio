@@ -9,6 +9,7 @@ import {
   Spacer,
   Center,
   useColorModeValue,
+  VisuallyHidden,
 } from "@chakra-ui/react";
 import games from "../data/game";
 import { PUBLIC_IMAGE_URL } from "../hooks";
@@ -32,6 +33,7 @@ const GamesPage = () => {
   return (
     <Box>
       <Box p={[4, 8]} maxW={"90rem"} mx={"auto"}>
+        <VisuallyHidden as="h1">Simplay Studio Games</VisuallyHidden>
         <SimpleGrid
           columns={[1, 2, 3, 4]}
           spacing={["20px", "40px", "50px"]}

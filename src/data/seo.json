@@ -25,7 +25,10 @@
       "game": {
         "name": "Kill 1 Million Mosquitoes",
         "platform": "PC",
-        "genre": ["Action", "Shooter"],
+        "genre": [
+          "Action",
+          "Shooter"
+        ],
         "url": "https://store.steampowered.com/app/5594260/Kill_1_Million_Mosquitoes",
         "screenshots": [
           "https://simplaystudio.com/images/kill-mosquito/shot-1.webp",
@@ -33,6 +36,123 @@
           "https://simplaystudio.com/images/kill-mosquito/shot-6.webp"
         ]
       }
+    },
+    "/games": {
+      "title": "Our Games – Simplay Studio",
+      "description": "Browse every Simplay Studio game: Kill 1 Million Mosquitoes, Fireworks Play, Fireworks Show Simulator, Knife Game and Basketball, with official store links.",
+      "image": "https://simplaystudio.com/images/kill-mosquito/hero.webp"
+    },
+    "/games/Fireworks_Play": {
+      "title": "Fireworks Play – 3D Fireworks Game for iOS and Android",
+      "description": "Play Fireworks Play, a realistic 3D fireworks game for iOS and Android. Build custom fireworks shows, explore the town and enjoy multiplayer with friends.",
+      "image": "https://simplaystudio.com/images/fireworks512.jpg",
+      "game": {
+        "name": "Fireworks Play",
+        "platform": [
+          "iOS",
+          "Android"
+        ],
+        "genre": [
+          "Simulation",
+          "Casual"
+        ],
+        "url": "https://play.google.com/store/apps/details?id=com.bluedot.fireworks",
+        "sameAs": [
+          "https://play.google.com/store/apps/details?id=com.bluedot.fireworks",
+          "https://apps.apple.com/app/id1582752606",
+          "https://fireworksplay.com"
+        ]
+      }
+    },
+    "/games/Knife_Game": {
+      "title": "Knife Game – Finger Stabbing Arcade Game for iOS and Android",
+      "description": "Try Knife Game, a digital finger-stabbing arcade game for iOS and Android from Simplay Studio. Get the official download links. Do not try it in real life.",
+      "image": "https://simplaystudio.com/images/knifegame.png",
+      "game": {
+        "name": "Knife Game",
+        "platform": [
+          "iOS",
+          "Android"
+        ],
+        "genre": [
+          "Arcade",
+          "Casual"
+        ],
+        "url": "https://play.google.com/store/apps/details?id=com.bluedot.knifegame",
+        "sameAs": [
+          "https://play.google.com/store/apps/details?id=com.bluedot.knifegame",
+          "https://apps.apple.com/app/id1508878493"
+        ]
+      }
+    },
+    "/games/Basketball": {
+      "title": "Basketball – Free Arcade Basketball Game for iOS and Android",
+      "description": "Play Basketball, a free arcade basketball game for iOS and Android from Simplay Studio with realistic physics, graphics and sound. Get the store links.",
+      "image": "https://simplaystudio.com/images/basketball.png",
+      "game": {
+        "name": "Basketball",
+        "platform": [
+          "iOS",
+          "Android"
+        ],
+        "genre": [
+          "Sports",
+          "Arcade"
+        ],
+        "url": "https://play.google.com/store/apps/details?id=com.bluedot.basketball.mini",
+        "sameAs": [
+          "https://play.google.com/store/apps/details?id=com.bluedot.basketball.mini",
+          "https://apps.apple.com/app/id1473843389"
+        ],
+        "screenshots": [
+          "https://simplaystudio.com/images/basketball/basketball.jpg"
+        ]
+      }
+    },
+    "/articles": {
+      "title": "Game News and Updates – Simplay Studio",
+      "description": "Read official Simplay Studio game news and Fireworks Play updates: new features, fireworks, props, maps and improvements for your next show."
+    },
+    "/articles/5": {
+      "title": "Fireworks Play Update: New Props and Shells – Simplay Studio",
+      "description": "Explore the Fireworks Play update with five new props, Fish in Water shells and new fireworks effects. Read the official feature details from Simplay Studio.",
+      "image": "https://simplaystudio.com/images/articles/article66.jpg"
+    },
+    "/articles/4": {
+      "title": "Fireworks Play Christmas Update (2023.12.1) – Simplay Studio",
+      "description": "Discover the Fireworks Play Christmas update from Simplay Studio: seasonal fireworks, new items and features to bring festive shows to life.",
+      "image": "https://simplaystudio.com/images/articles/article55.jpg"
+    },
+    "/articles/3": {
+      "title": "Fireworks Play 2023.8.1: 14 New Shells – Simplay Studio",
+      "description": "Read the Fireworks Play version 2023.8.1 update from Simplay Studio, introducing 14 new shells, and see the full list of added fireworks.",
+      "image": "https://simplaystudio.com/images/articles/article44.jpg"
+    },
+    "/articles/2": {
+      "title": "Fireworks Play 2023.7.1: New Farm Map – Simplay Studio",
+      "description": "Explore Fireworks Play version 2023.7.1 with the new Farm map and the Molotov Cocktail explosion. Read the official update details from Simplay Studio.",
+      "image": "https://simplaystudio.com/images/articles/article1.jpg"
+    },
+    "/articles/1": {
+      "title": "Fireworks Play 2023.6.1: Big City Map – Simplay Studio",
+      "description": "Discover Fireworks Play version 2023.6.1, featuring the Big City map, the events feature and new items. Read the official update details from Simplay Studio.",
+      "image": "https://simplaystudio.com/images/articles/article33.jpg"
+    },
+    "/release-note": {
+      "title": "Fireworks Play Release Notes – Simplay Studio",
+      "description": "Browse the official Fireworks Play release notes from Simplay Studio: the latest changes, new fireworks, features, improvements and fixes by version."
+    },
+    "/contact": {
+      "title": "Contact Simplay Studio – Game Support and Enquiries",
+      "description": "Get in touch with Simplay Studio for game support, business enquiries, feedback and partnerships for our PC and mobile games."
+    },
+    "/privacy": {
+      "title": "Privacy Policy – Simplay Studio",
+      "description": "Read the Simplay Studio privacy policy to learn how information is collected, used and protected when you play our games or use our services."
+    },
+    "/knifegame/privacy": {
+      "title": "Knife Game Privacy Policy – Simplay Studio",
+      "description": "Read the Knife Game privacy policy: what data is collected, how advertising and purchases work, and your privacy rights when playing the game."
     }
   }
 }
