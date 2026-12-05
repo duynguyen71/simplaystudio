@@ -39,7 +39,7 @@ const jsonLdFor = (route, page) => {
       screenshot: game.screenshots,
       gamePlatform: game.platform,
       genre: game.genre,
-      sameAs: [game.url],
+      sameAs: game.sameAs || [game.url],
       publisher: { "@type": "Organization", name: seo.organization.name },
       author: { "@type": "Organization", name: seo.organization.name },
     };

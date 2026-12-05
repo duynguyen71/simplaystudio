@@ -86,7 +86,12 @@ const GameDetailPage = () => {
 
           {/* Game Download */}
           <VStack spacing={1} alignItems={"start"} alignSelf={"start"}>
-            <Text fontSize={"2xl"} fontWeight={"500"} letterSpacing={1.5}>
+            <Text
+              as="h1"
+              fontSize={"2xl"}
+              fontWeight={"500"}
+              letterSpacing={1.5}
+            >
               {game.name}
             </Text>
             {game.shortDescription && (
