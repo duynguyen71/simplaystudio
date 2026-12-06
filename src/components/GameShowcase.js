@@ -252,7 +252,7 @@ const GameShowcase = ({ game }) => {
                         display="block"
                         w="100%"
                         objectFit="cover"
-                        style={{ aspectRatio: "960 / 444" }}
+                        style={{ aspectRatio: feature.aspect || "960 / 444" }}
                       />
                     ) : (
                       <Box
@@ -265,7 +265,7 @@ const GameShowcase = ({ game }) => {
                         aria-label={feature.title}
                         display="block"
                         w="100%"
-                        style={{ aspectRatio: "960 / 444" }}
+                        style={{ aspectRatio: feature.aspect || "960 / 444" }}
                       />
                     )}
                   </Box>

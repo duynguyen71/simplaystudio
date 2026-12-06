@@ -75,7 +75,8 @@ const games = [
       features: [
         {
           title: "Ducks on your desktop",
-          image: "daisy-duck/feature-desktop.webp",
+          video: "daisy-duck/desktop.mp4",
+          aspect: "2 / 1",
           text: "The window is see-through and clicks pass straight to your apps, so the ducks waddle over your desktop while you work. Close the game and the farm keeps going for up to 12 hours.",
         },
         {
