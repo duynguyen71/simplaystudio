@@ -71,12 +71,13 @@ const games = [
       logo: "daisy-duck/logo.webp",
       tagline:
         "A cozy duck farm that lives on your desktop. Feed them. Watch them bloom.",
-      clip: "daisy-duck/spell.mp4",
+      clip: "daisy-duck/desktop.mp4",
+      clipAspect: "2 / 1",
       features: [
         {
           title: "Ducks on your desktop",
-          video: "daisy-duck/desktop.mp4",
-          aspect: "2 / 1",
+          video: "daisy-duck/spell.mp4",
+          aspect: "16 / 9",
           text: "The window is see-through and clicks pass straight to your apps, so the ducks waddle over your desktop while you work. Close the game and the farm keeps going for up to 12 hours.",
         },
         {

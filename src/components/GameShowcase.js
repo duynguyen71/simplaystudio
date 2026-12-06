@@ -180,7 +180,7 @@ const GameShowcase = ({ game }) => {
                 aria-label={`${name} gameplay`}
                 display="block"
                 w="100%"
-                style={{ aspectRatio: "16 / 9" }}
+                style={{ aspectRatio: showcase.clipAspect || "16 / 9" }}
               />
             </Box>
           </Reveal>
