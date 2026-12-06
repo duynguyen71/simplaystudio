@@ -56,6 +56,50 @@ const games = [
     },
   },
   {
+    name: "Daisy Duck",
+    shortDescription: "A cozy duck farm that lives on your desktop.",
+    bio: "Ducks wander over your windows, crowd round their seed buckets like blooming daisies and lay eggs. Collect them, hatch rare gold and rainbow ducklings, and chase the night fox away while you work.",
+    thumb: "daisy-duck-icon.png",
+    image: "daisy-duck-icon.png",
+    images: [],
+    videos: [],
+    comingSoon: true,
+    platform: {},
+    path: "Daisy_Duck",
+    showcase: {
+      hero: "daisy-duck/hero.webp",
+      logo: "daisy-duck/logo.webp",
+      tagline:
+        "A cozy duck farm that lives on your desktop. Feed them. Watch them bloom.",
+      about: [
+        {
+          title: "A little farm on your desktop",
+          text: "The window is see-through and clicks pass straight to your apps, so the ducks waddle over your desktop while you work, browse or watch something.",
+        },
+        {
+          title: "Feed them and watch them bloom",
+          text: "Morning and evening the ducks get hungry and gather round the seed buckets, turning every bucket into a big white daisy. A fed duck lays an egg.",
+        },
+        {
+          title: "Collect, hatch, sell",
+          text: "Pull in eggs and ducks with the magnet tools, hatch eggs in the nest, sell at the shop and grow the flock.",
+        },
+        {
+          title: "Rare colours",
+          text: "Seven colours, black ducks, rainbow ducks with all seven from beak to tail, and the gold duck: about one egg in two thousand.",
+        },
+        {
+          title: "Watch out for the fox",
+          text: "Some nights a fox slips in from the edge of the screen to steal eggs and grab ducks. Click it to chase it away and dig its buried eggs back up.",
+        },
+        {
+          title: "It keeps going while you're away",
+          text: "Close the game and the farm carries on for up to 12 hours: ducks eat, lay their eggs, and a Welcome back card tells you what happened.",
+        },
+      ],
+    },
+  },
+  {
     name: "Fireworks Play",
     shortDescription: "A Realistic 3D Fireworks Game!",
     bio: "Want to walk around the town, fire it up, and share the excitement with friends? Want to set up your own firework show collaboratively? Everything you need about fireworks is in this Fireworks Play game, now with multiplayer functionality!",
