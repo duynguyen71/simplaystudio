@@ -80,12 +80,12 @@ const games = [
         },
         {
           title: "Feed them, watch them bloom",
-          image: "daisy-duck/feature-bloom.webp",
+          video: "daisy-duck/bloom.mp4",
           text: "Morning and evening the ducks gather round the seed buckets, turning every bucket into a big daisy. A fed duck lays an egg.",
         },
         {
           title: "Collect, hatch & sell",
-          video: "daisy-duck/magnet.mp4",
+          video: "daisy-duck/sell.mp4",
           text: "Pull in eggs and ducks with the magnet tools, hatch eggs in the nest, sell at the shop and grow the flock.",
         },
         {
