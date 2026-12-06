@@ -97,6 +97,13 @@ const games = [
           text: "Close the game and the farm carries on for up to 12 hours: ducks eat, lay their eggs, and a Welcome back card tells you what happened.",
         },
       ],
+      screenshots: [
+        "daisy-duck/shot-1.webp",
+        "daisy-duck/shot-2.webp",
+        "daisy-duck/shot-3.webp",
+        "daisy-duck/shot-4.webp",
+        "daisy-duck/shot-5.webp",
+      ],
     },
   },
   {
