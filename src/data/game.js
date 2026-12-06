@@ -71,6 +71,7 @@ const games = [
       logo: "daisy-duck/logo.webp",
       tagline:
         "A cozy duck farm that lives on your desktop. Feed them. Watch them bloom.",
+      clip: "daisy-duck/spell.mp4",
       features: [
         {
           title: "Ducks on your desktop",
@@ -84,7 +85,7 @@ const games = [
         },
         {
           title: "Collect, hatch & sell",
-          image: "daisy-duck/feature-shop.webp",
+          video: "daisy-duck/magnet.mp4",
           text: "Pull in eggs and ducks with the magnet tools, hatch eggs in the nest, sell at the shop and grow the flock.",
         },
         {
@@ -99,7 +100,7 @@ const games = [
         },
         {
           title: "Wind gusts",
-          image: "daisy-duck/feature-wind.webp",
+          video: "daisy-duck/wind.mp4",
           text: "Now and then a gust sweeps across the farm, sending ducks tumbling and feathers flying.",
         },
       ],
