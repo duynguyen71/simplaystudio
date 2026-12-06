@@ -187,37 +187,6 @@ const GameShowcase = ({ game }) => {
           </Reveal>
         )}
 
-        {/* About: short text cards, for games without feature videos yet */}
-        {showcase.about?.length > 0 && (
-          <SimpleGrid
-            columns={{ base: 1, md: 2, xl: 3 }}
-            spacing={{ base: "1rem", md: "1.5rem" }}
-            mt={{ base: "2rem", md: "3rem" }}
-            mx="auto"
-            maxW="72rem"
-          >
-            {showcase.about.map((item, index) => (
-              <Reveal key={item.title} delay={(index % 3) * 0.08}>
-                <VStack
-                  h="100%"
-                  align="flex-start"
-                  spacing="0.5rem"
-                  p={{ base: "1.25rem", md: "1.5rem" }}
-                  borderRadius="xl"
-                  border="1px solid"
-                  borderColor="whiteAlpha.200"
-                  bg="whiteAlpha.50"
-                >
-                  <Heading as="h2" fontSize={{ base: "lg", md: "xl" }} m={0}>
-                    {item.title}
-                  </Heading>
-                  <Text color="gray.400">{item.text}</Text>
-                </VStack>
-              </Reveal>
-            ))}
-          </SimpleGrid>
-        )}
-
         {/* Features */}
         {showcase.features?.length > 0 && (
           <VStack
@@ -245,18 +214,30 @@ const GameShowcase = ({ game }) => {
                     boxShadow="0 12px 40px rgba(0,0,0,0.45)"
                     bg="black"
                   >
-                    <Box
-                      as="video"
-                      src={`${PUBLIC_VIDEO_URL}/${feature.video}`}
-                      autoPlay
-                      loop
-                      muted
-                      playsInline
-                      aria-label={feature.title}
-                      display="block"
-                      w="100%"
-                      style={{ aspectRatio: "960 / 444" }}
-                    />
+                    {feature.image ? (
+                      <Image
+                        src={`${PUBLIC_IMAGE_URL}/${feature.image}`}
+                        alt={feature.title}
+                        loading="lazy"
+                        display="block"
+                        w="100%"
+                        objectFit="cover"
+                        style={{ aspectRatio: "960 / 444" }}
+                      />
+                    ) : (
+                      <Box
+                        as="video"
+                        src={`${PUBLIC_VIDEO_URL}/${feature.video}`}
+                        autoPlay
+                        loop
+                        muted
+                        playsInline
+                        aria-label={feature.title}
+                        display="block"
+                        w="100%"
+                        style={{ aspectRatio: "960 / 444" }}
+                      />
+                    )}
                   </Box>
                   <VStack
                     flex="1"

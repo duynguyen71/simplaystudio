@@ -71,30 +71,36 @@ const games = [
       logo: "daisy-duck/logo.webp",
       tagline:
         "A cozy duck farm that lives on your desktop. Feed them. Watch them bloom.",
-      about: [
+      features: [
         {
-          title: "A little farm on your desktop",
-          text: "The window is see-through and clicks pass straight to your apps, so the ducks waddle over your desktop while you work, browse or watch something.",
+          title: "Ducks on your desktop",
+          image: "daisy-duck/feature-desktop.webp",
+          text: "The window is see-through and clicks pass straight to your apps, so the ducks waddle over your desktop while you work. Close the game and the farm keeps going for up to 12 hours.",
         },
         {
-          title: "Feed them and watch them bloom",
-          text: "Morning and evening the ducks get hungry and gather round the seed buckets, turning every bucket into a big white daisy. A fed duck lays an egg.",
+          title: "Feed them, watch them bloom",
+          image: "daisy-duck/feature-bloom.webp",
+          text: "Morning and evening the ducks gather round the seed buckets, turning every bucket into a big daisy. A fed duck lays an egg.",
         },
         {
-          title: "Collect, hatch, sell",
+          title: "Collect, hatch & sell",
+          image: "daisy-duck/feature-shop.webp",
           text: "Pull in eggs and ducks with the magnet tools, hatch eggs in the nest, sell at the shop and grow the flock.",
         },
         {
           title: "Rare colours",
-          text: "Seven colours, black ducks, rainbow ducks with all seven from beak to tail, and the gold duck: about one egg in two thousand.",
+          image: "daisy-duck/feature-rare.webp",
+          text: "Seven colours, black ducks, rainbow ducks from beak to tail, and the gold duck: about one egg in two thousand.",
         },
         {
           title: "Watch out for the fox",
-          text: "Some nights a fox slips in from the edge of the screen to steal eggs and grab ducks. Click it to chase it away and dig its buried eggs back up.",
+          image: "daisy-duck/feature-fox.webp",
+          text: "Some nights a fox sneaks in to steal eggs and grab ducks. Click it to chase it away and dig its buried eggs back up.",
         },
         {
-          title: "It keeps going while you're away",
-          text: "Close the game and the farm carries on for up to 12 hours: ducks eat, lay their eggs, and a Welcome back card tells you what happened.",
+          title: "Wind gusts",
+          image: "daisy-duck/feature-wind.webp",
+          text: "Now and then a gust sweeps across the farm, sending ducks tumbling and feathers flying.",
         },
       ],
       screenshots: [
