@@ -156,6 +156,36 @@ const GameShowcase = ({ game }) => {
         maxW={{ base: "72rem", xl: "88rem", "2xl": "100rem" }}
         px={{ base: "1rem", md: "2rem" }}
       >
+        {/* Clip: a silent looping video in place of a trailer */}
+        {!showcase.trailer && showcase.clip && (
+          <Reveal>
+            <Box
+              mt={{ base: "2rem", md: "3rem" }}
+              mx="auto"
+              maxW="72rem"
+              borderRadius="xl"
+              overflow="hidden"
+              border="1px solid"
+              borderColor="whiteAlpha.300"
+              boxShadow="0 12px 40px rgba(0,0,0,0.45)"
+              bg="black"
+            >
+              <Box
+                as="video"
+                src={`${PUBLIC_VIDEO_URL}/${showcase.clip}`}
+                autoPlay
+                loop
+                muted
+                playsInline
+                aria-label={`${name} gameplay`}
+                display="block"
+                w="100%"
+                style={{ aspectRatio: showcase.clipAspect || "16 / 9" }}
+              />
+            </Box>
+          </Reveal>
+        )}
+
         {/* Trailer */}
         {showcase.trailer && (
           <Reveal>
@@ -214,18 +244,30 @@ const GameShowcase = ({ game }) => {
                     boxShadow="0 12px 40px rgba(0,0,0,0.45)"
                     bg="black"
                   >
-                    <Box
-                      as="video"
-                      src={`${PUBLIC_VIDEO_URL}/${feature.video}`}
-                      autoPlay
-                      loop
-                      muted
-                      playsInline
-                      aria-label={feature.title}
-                      display="block"
-                      w="100%"
-                      style={{ aspectRatio: "960 / 444" }}
-                    />
+                    {feature.image ? (
+                      <Image
+                        src={`${PUBLIC_IMAGE_URL}/${feature.image}`}
+                        alt={feature.title}
+                        loading="lazy"
+                        display="block"
+                        w="100%"
+                        objectFit="cover"
+                        style={{ aspectRatio: feature.aspect || "960 / 444" }}
+                      />
+                    ) : (
+                      <Box
+                        as="video"
+                        src={`${PUBLIC_VIDEO_URL}/${feature.video}`}
+                        autoPlay
+                        loop
+                        muted
+                        playsInline
+                        aria-label={feature.title}
+                        display="block"
+                        w="100%"
+                        style={{ aspectRatio: feature.aspect || "960 / 444" }}
+                      />
+                    )}
                   </Box>
                   <VStack
                     flex="1"

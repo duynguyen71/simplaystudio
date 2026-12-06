@@ -56,6 +56,66 @@ const games = [
     },
   },
   {
+    name: "Daisy Duck",
+    shortDescription: "A cozy duck farm that lives on your desktop.",
+    bio: "Ducks wander over your windows, crowd round their seed buckets like blooming daisies and lay eggs. Collect them, hatch rare gold and rainbow ducklings, and chase the night fox away while you work.",
+    thumb: "daisy-duck-icon.png",
+    image: "daisy-duck-icon.png",
+    images: [],
+    videos: [],
+    comingSoon: true,
+    platform: {},
+    path: "Daisy_Duck",
+    showcase: {
+      hero: "daisy-duck/hero.webp",
+      logo: "daisy-duck/logo.webp",
+      tagline:
+        "A cozy duck farm that lives on your desktop. Feed them. Watch them bloom.",
+      clip: "daisy-duck/desktop.mp4",
+      clipAspect: "2 / 1",
+      features: [
+        {
+          title: "Ducks on your desktop",
+          video: "daisy-duck/spell.mp4",
+          aspect: "16 / 9",
+          text: "The window is see-through and clicks pass straight to your apps, so the ducks waddle over your desktop while you work. Close the game and the farm keeps going for up to 12 hours.",
+        },
+        {
+          title: "Feed them, watch them bloom",
+          video: "daisy-duck/bloom.mp4",
+          text: "Morning and evening the ducks gather round the seed buckets, turning every bucket into a big daisy. A fed duck lays an egg.",
+        },
+        {
+          title: "Collect, hatch & sell",
+          video: "daisy-duck/sell.mp4",
+          text: "Pull in eggs and ducks with the magnet tools, hatch eggs in the nest, sell at the shop and grow the flock.",
+        },
+        {
+          title: "Rare colours",
+          image: "daisy-duck/feature-rare.webp",
+          text: "Seven colours, black ducks, rainbow ducks from beak to tail, and the gold duck: about one egg in two thousand.",
+        },
+        {
+          title: "Watch out for the fox",
+          image: "daisy-duck/feature-fox.webp",
+          text: "Some nights a fox sneaks in to steal eggs and grab ducks. Click it to chase it away and dig its buried eggs back up.",
+        },
+        {
+          title: "Wind gusts",
+          video: "daisy-duck/wind.mp4",
+          text: "Now and then a gust sweeps across the farm, sending ducks tumbling and feathers flying.",
+        },
+      ],
+      screenshots: [
+        "daisy-duck/shot-1.webp",
+        "daisy-duck/shot-2.webp",
+        "daisy-duck/shot-3.webp",
+        "daisy-duck/shot-4.webp",
+        "daisy-duck/shot-5.webp",
+      ],
+    },
+  },
+  {
     name: "Fireworks Play",
     shortDescription: "A Realistic 3D Fireworks Game!",
     bio: "Want to walk around the town, fire it up, and share the excitement with friends? Want to set up your own firework show collaboratively? Everything you need about fireworks is in this Fireworks Play game, now with multiplayer functionality!",
