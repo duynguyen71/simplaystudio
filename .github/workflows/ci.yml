@@ -53,7 +53,8 @@ jobs:
   notify:
     needs: build
     runs-on: ubuntu-latest
-    if: always()
+    # Only a merge (push) into master is announced; pull requests stay quiet.
+    if: always() && github.event_name == 'push' && github.ref == 'refs/heads/master'
     steps:
       - name: Prepare notification
         id: info
@@ -66,11 +67,11 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           TELEGRAM_MESSAGE: |
-            *SIMPLAY STUDIO — BUILD*
+            *SIMPLAY STUDIO — MASTER DEPLOY*
 
             *Result:* `${{ needs.build.result == 'success' && 'SUCCESS' || (needs.build.result == 'failure' && 'FAILED' || 'CANCELLED') }}`
             *Repository:* `${{ github.repository }}`
-            *Branch:* `${{ github.head_ref || github.ref_name }}`
+            *Branch:* `${{ github.ref_name }}`
             *Commit:* [`${{ steps.info.outputs.short_sha }}`](https://github.com/${{ github.repository }}/commit/${{ github.sha }})
             *Workflow:* `${{ github.workflow }}`
             *Triggered by:* `${{ github.actor }}`
