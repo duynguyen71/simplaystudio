@@ -3,6 +3,7 @@ import {
   Box,
   Button,
   Container,
+  Flex,
   Heading,
   HStack,
   Icon,
@@ -12,7 +13,6 @@ import {
   ModalCloseButton,
   ModalContent,
   ModalOverlay,
-  SimpleGrid,
   Stack,
   Text,
   VStack,
@@ -303,35 +303,45 @@ const GameShowcase = ({ game }) => {
         {/* Screenshots */}
         {shots.length > 0 && (
           <Box mt={{ base: "3.5rem", md: "6rem" }}>
-            <SimpleGrid columns={{ base: 1, sm: 2, xl: 5 }} spacing="1rem">
+            {/* Wraps like a grid, but a last row that isn't full sits in the middle. */}
+            <Flex wrap="wrap" justify="center" gap="1rem">
               {shots.map((shot, index) => (
-                <Reveal key={shot} delay={(index % 5) * 0.08}>
-                  <Box
-                    as="button"
-                    type="button"
-                    aria-label={`Open screenshot ${index + 1}`}
-                    onClick={() => setOpenIndex(index)}
-                    display="block"
-                    w="100%"
-                    borderRadius="lg"
-                    overflow="hidden"
-                    border="1px solid"
-                    borderColor="whiteAlpha.200"
-                  >
-                    <Image
-                      src={`${PUBLIC_IMAGE_URL}/${shot}`}
-                      alt={`${name} screenshot ${index + 1}`}
-                      loading="lazy"
+                <Box
+                  key={shot}
+                  w={{
+                    base: "100%",
+                    sm: "calc((100% - 1rem) / 2)",
+                    xl: "calc((100% - 4rem) / 5)",
+                  }}
+                >
+                  <Reveal delay={(index % 5) * 0.08}>
+                    <Box
+                      as="button"
+                      type="button"
+                      aria-label={`Open screenshot ${index + 1}`}
+                      onClick={() => setOpenIndex(index)}
+                      display="block"
                       w="100%"
-                      aspectRatio={16 / 9}
-                      objectFit="cover"
-                      transition="transform 0.3s ease"
-                      _hover={{ transform: "scale(1.05)" }}
-                    />
-                  </Box>
-                </Reveal>
+                      borderRadius="lg"
+                      overflow="hidden"
+                      border="1px solid"
+                      borderColor="whiteAlpha.200"
+                    >
+                      <Image
+                        src={`${PUBLIC_IMAGE_URL}/${shot}`}
+                        alt={`${name} screenshot ${index + 1}`}
+                        loading="lazy"
+                        w="100%"
+                        aspectRatio={16 / 9}
+                        objectFit="cover"
+                        transition="transform 0.3s ease"
+                        _hover={{ transform: "scale(1.05)" }}
+                      />
+                    </Box>
+                  </Reveal>
+                </Box>
               ))}
-            </SimpleGrid>
+            </Flex>
           </Box>
         )}
 
