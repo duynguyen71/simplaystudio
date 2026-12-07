@@ -15,7 +15,7 @@
   "pages": {
     "/": {
       "title": "Simplay Studio – Indie Games for PC and Mobile",
-      "description": "Simplay Studio makes indie games for PC and mobile: Kill 1 Million Mosquitoes, Fireworks Show Simulator, Fireworks Play, Knife Game and Basketball.",
+      "description": "Simplay Studio makes indie games for PC and mobile: Kill 1 Million Mosquitoes, Daisy Duck, Fireworks Show Simulator, Fireworks Play, Knife Game and Basketball.",
       "h1": "Simplay Studio – Indie Games for PC and Mobile"
     },
     "/games/Kill_1_Million_Mosquitoes": {
@@ -37,9 +37,31 @@
         ]
       }
     },
+    "/games/Daisy_Duck": {
+      "title": "Daisy Duck – Cozy Desktop Duck Farm, Coming Soon",
+      "description": "Daisy Duck is a cozy duck farm that lives on your desktop. Feed ducks, collect eggs, hatch rare gold and rainbow ducklings and chase the night fox away.",
+      "image": "https://simplaystudio.com/images/daisy-duck/shot-garden.webp",
+      "game": {
+        "name": "Daisy Duck",
+        "platform": [
+          "PC",
+          "macOS"
+        ],
+        "genre": [
+          "Simulation",
+          "Casual"
+        ],
+        "url": "https://simplaystudio.com/games/Daisy_Duck",
+        "screenshots": [
+          "https://simplaystudio.com/images/daisy-duck/shot-chrome-1.webp",
+          "https://simplaystudio.com/images/daisy-duck/shot-garden.webp",
+          "https://simplaystudio.com/images/daisy-duck/shot-heart.webp"
+        ]
+      }
+    },
     "/games": {
       "title": "Our Games – Simplay Studio",
-      "description": "Browse every Simplay Studio game: Kill 1 Million Mosquitoes, Fireworks Play, Fireworks Show Simulator, Knife Game and Basketball, with official store links.",
+      "description": "Browse every Simplay Studio game: Kill 1 Million Mosquitoes, Daisy Duck, Fireworks Play, Fireworks Show Simulator, Knife Game and Basketball, with store links.",
       "image": "https://simplaystudio.com/images/kill-mosquito/hero.webp"
     },
     "/games/Fireworks_Play": {
