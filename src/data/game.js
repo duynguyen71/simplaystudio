@@ -112,6 +112,9 @@ const games = [
       ],
       screenshots: [
         "daisy-duck/shot-chrome-1.webp",
+        "daisy-duck/shot-garden.webp",
+        "daisy-duck/shot-gold.webp",
+        "daisy-duck/shot-heart.webp",
         "daisy-duck/shot-rare.webp",
         "daisy-duck/shot-wind.webp",
         "daisy-duck/shot-fox.webp",
