@@ -75,10 +75,10 @@ const games = [
       clipAspect: "2 / 1",
       features: [
         {
-          title: "Ducks on your desktop",
+          title: "Spell it in daisies",
           video: "daisy-duck/spell.mp4",
           aspect: "16 / 9",
-          text: "The window is see-through and clicks pass straight to your apps, so the ducks waddle over your desktop while you work. Close the game and the farm keeps going for up to 12 hours.",
+          text: "Drop seed buckets anywhere and the hungry ducks rush in, turning each bucket into a daisy. Line them up and they spell a word, right on your desktop: the window is see-through and clicks pass straight to your apps. Close the game and the farm keeps going for up to 12 hours.",
         },
         {
           title: "Feed them, watch them bloom",
@@ -88,25 +88,34 @@ const games = [
         {
           title: "Collect, hatch & sell",
           video: "daisy-duck/sell.mp4",
+          aspect: "16 / 9",
           text: "Pull in eggs and ducks with the magnet tools, hatch eggs in the nest, sell at the shop and grow the flock.",
         },
         {
           title: "Rare colours",
-          image: "daisy-duck/feature-rare.webp",
+          video: "daisy-duck/rare.mp4",
+          aspect: "16 / 9",
           text: "Seven colours, black ducks, rainbow ducks from beak to tail, and the gold duck: about one egg in two thousand.",
         },
         {
           title: "Watch out for the fox",
-          image: "daisy-duck/feature-fox.webp",
+          video: "daisy-duck/fox.mp4",
+          aspect: "16 / 9",
           text: "Some nights a fox sneaks in to steal eggs and grab ducks. Click it to chase it away and dig its buried eggs back up.",
         },
         {
           title: "Wind gusts",
           video: "daisy-duck/wind.mp4",
+          aspect: "16 / 9",
           text: "Now and then a gust sweeps across the farm, sending ducks tumbling and feathers flying.",
         },
       ],
       screenshots: [
+        "daisy-duck/shot-chrome-1.webp",
+        "daisy-duck/shot-rare.webp",
+        "daisy-duck/shot-wind.webp",
+        "daisy-duck/shot-fox.webp",
+        "daisy-duck/shot-chrome-2.webp",
         "daisy-duck/shot-1.webp",
         "daisy-duck/shot-2.webp",
         "daisy-duck/shot-3.webp",
