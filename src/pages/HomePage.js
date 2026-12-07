@@ -48,11 +48,12 @@ const HomePage = () => {
         {games.map((game, index) => (
           <Box
             key={game.name}
+            // Rows of 2, 3 or 6, so the six games always fill their rows (no game left alone on the last one).
             w={{
               base: "100%",
               sm: "calc((100% - 1.5rem) / 2)",
               md: "calc((100% - 4rem) / 3)",
-              xl: "calc((100% - 8rem) / 5)",
+              "2xl": "calc((100% - 10rem) / 6)",
             }}
           >
             <motion.div

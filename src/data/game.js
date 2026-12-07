@@ -64,7 +64,13 @@ const games = [
     images: [],
     videos: [],
     comingSoon: true,
-    platform: {},
+    platform: {
+      // Coming to Steam; the store page is not live yet, so no link (no Steam button, but the card shows the Steam badge).
+      steam: {
+        link: "",
+        rating: "",
+      },
+    },
     path: "Daisy_Duck",
     showcase: {
       hero: "daisy-duck/hero.webp",

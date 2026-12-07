@@ -79,10 +79,11 @@ const GameCard = (props) => {
               bottom="7%"
               transform="translateX(-50%)"
               pointerEvents="none"
-              spacing="0.5rem"
+              spacing={{ base: "0.5rem", "2xl": "0.4rem" }}
               whiteSpace="nowrap"
-              px="0.9rem"
-              py="0.35rem"
+              // Six cards in a row (2xl) are small: so is the badge, so it stays clear of the rounded corners.
+              px={{ base: "0.9rem", "2xl": "0.7rem" }}
+              py={{ base: "0.35rem", "2xl": "0.3rem" }}
               borderRadius="full"
               border="1px solid rgba(255, 255, 255, 0.7)"
               bgGradient="linear(to-r, #1a9fff, #66c0f4)"
@@ -91,12 +92,16 @@ const GameCard = (props) => {
               textShadow="0 1px 2px rgba(0, 0, 0, 0.35)"
             >
               {platform?.steam && (
-                <Icon as={FaSteam} boxSize="1.1rem" aria-hidden="true" />
+                <Icon
+                  as={FaSteam}
+                  boxSize={{ base: "1.1rem", "2xl": "0.95rem" }}
+                  aria-hidden="true"
+                />
               )}
               <Text
-                fontSize="sm"
+                fontSize={{ base: "sm", "2xl": "xs" }}
                 fontWeight="semibold"
-                letterSpacing="0.08em"
+                letterSpacing={{ base: "0.08em", "2xl": "0.06em" }}
                 textTransform="uppercase"
               >
                 Coming soon
