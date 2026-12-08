@@ -16,6 +16,7 @@ import {
   Stack,
   Text,
   VStack,
+  VisuallyHidden,
 } from "@chakra-ui/react";
 import { ChevronLeftIcon, ChevronRightIcon } from "@chakra-ui/icons";
 import { FaSteam } from "react-icons/fa";
@@ -66,6 +67,8 @@ const GameShowcase = ({ game }) => {
   const steamLink = game.platform?.steam?.link;
   const shots = showcase.screenshots || [];
   const [openIndex, setOpenIndex] = useState(null);
+  // The hero art already shows the game's logo: draw it whole, with no logo on top.
+  const logoInArt = Boolean(showcase.heroHasLogo);
 
   const showPrev = useCallback(
     () => setOpenIndex((i) => (i - 1 + shots.length) % shots.length),
@@ -89,35 +92,59 @@ const GameShowcase = ({ game }) => {
   return (
     <Box w="100%" pb={{ base: "3rem", md: "5rem" }}>
       {/* Hero */}
+      {logoInArt && (
+        <Box position="relative" w="100%">
+          <Image
+            src={`${PUBLIC_IMAGE_URL}/${showcase.hero}`}
+            alt=""
+            w="100%"
+            maxH="80vh"
+            objectFit="cover"
+            display="block"
+          />
+          <Box
+            position="absolute"
+            inset={0}
+            bgGradient="linear(to-b, transparent 85%, #1A202C 100%)"
+          />
+        </Box>
+      )}
       <Box
         position="relative"
         w="100%"
-        minH={{ base: "26rem", md: "34rem", xl: "40rem" }}
-        bgImage={`url(${PUBLIC_IMAGE_URL}/${showcase.hero})`}
+        minH={logoInArt ? undefined : { base: "26rem", md: "34rem", xl: "40rem" }}
+        bgImage={logoInArt ? undefined : `url(${PUBLIC_IMAGE_URL}/${showcase.hero})`}
         bgSize="cover"
         bgPosition="center"
         display="flex"
         alignItems="flex-end"
+        pt={logoInArt ? { base: "1.5rem", md: "2rem" } : undefined}
       >
-        <Box
-          position="absolute"
-          inset={0}
-          bgGradient="linear(to-b, rgba(23,25,35,0.15) 0%, rgba(23,25,35,0.45) 55%, #1A202C 100%)"
-        />
+        {!logoInArt && (
+          <Box
+            position="absolute"
+            inset={0}
+            bgGradient="linear(to-b, rgba(23,25,35,0.15) 0%, rgba(23,25,35,0.45) 55%, #1A202C 100%)"
+          />
+        )}
         <Container
           maxW="72rem"
           position="relative"
           pb={{ base: "2rem", md: "3rem" }}
         >
           <VStack spacing={{ base: "1rem", md: "1.25rem" }} textAlign="center">
-            <Heading as="h1" w={{ base: "85%", md: "34rem" }} maxW="100%" m={0}>
-              <Image
-                src={`${PUBLIC_IMAGE_URL}/${showcase.logo}`}
-                alt={name}
-                w="100%"
-                filter="drop-shadow(0 8px 24px rgba(0,0,0,0.6))"
-              />
-            </Heading>
+            {logoInArt ? (
+              <VisuallyHidden as="h1">{name}</VisuallyHidden>
+            ) : (
+              <Heading as="h1" w={{ base: "85%", md: "34rem" }} maxW="100%" m={0}>
+                <Image
+                  src={`${PUBLIC_IMAGE_URL}/${showcase.logo}`}
+                  alt={name}
+                  w="100%"
+                  filter="drop-shadow(0 8px 24px rgba(0,0,0,0.6))"
+                />
+              </Heading>
+            )}
             {showcase.tagline && (
               <Text
                 fontSize={{ base: "md", md: "xl" }}
