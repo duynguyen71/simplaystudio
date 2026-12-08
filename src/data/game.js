@@ -57,7 +57,7 @@ const games = [
   },
   {
     name: "Daisy Duck",
-    shortDescription: "A cozy duck farm that lives on your desktop.",
+    shortDescription: "A cozy desktop companion game: a duck farm that lives on your desktop.",
     bio: "Ducks wander over your windows, crowd round their seed buckets like blooming daisies and lay eggs. Collect them, hatch rare gold and rainbow ducklings, and chase the night fox away while you work.",
     thumb: "daisy-duck-icon.png",
     image: "daisy-duck-icon.png",
@@ -74,9 +74,10 @@ const games = [
     path: "Daisy_Duck",
     showcase: {
       hero: "daisy-duck/hero.webp",
+      heroHasLogo: true,
       logo: "daisy-duck/logo.webp",
       tagline:
-        "A cozy duck farm that lives on your desktop. Feed them. Watch them bloom.",
+        "A cozy desktop companion game: a little duck farm that lives on your desktop while you work. Feed them. Watch them bloom.",
       clip: "daisy-duck/desktop.mp4",
       clipAspect: "2 / 1",
       features: [
