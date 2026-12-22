@@ -65,9 +65,8 @@ const games = [
     videos: [],
     comingSoon: true,
     platform: {
-      // Coming to Steam; the store page is not live yet, so no link (no Steam button, but the card shows the Steam badge).
       steam: {
-        link: "",
+        link: "https://store.steampowered.com/app/5827440",
         rating: "",
       },
     },
@@ -120,6 +119,11 @@ const games = [
       screenshots: [
         "daisy-duck/shot-chrome-1.webp",
         "daisy-duck/shot-ui-full.webp",
+        "daisy-duck/shot-pond.webp",
+        "daisy-duck/shot-meadow.webp",
+        "daisy-duck/shot-gust.webp",
+        "daisy-duck/shot-blue.webp",
+        "daisy-duck/shot-hungry.webp",
         "daisy-duck/shot-garden.webp",
         "daisy-duck/shot-gold.webp",
         "daisy-duck/shot-heart.webp",
