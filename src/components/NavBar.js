@@ -27,7 +27,7 @@ export default function WithAction() {
   return (
     <Flex
       position={"sticky"}
-      top={showNavbar ? 0 : "-80px"}
+      top={showNavbar ? 0 : "-120px"}
       transition="top 0.3s ease-in-out"
       justifyContent={"center"}
       alignContent={"center"}
@@ -44,7 +44,7 @@ export default function WithAction() {
           alt="Simplay Studio"
           htmlWidth="936"
           htmlHeight="214"
-          h={{ base: "2.5rem", md: "3rem" }}
+          h={{ base: "3.5rem", md: "4.5rem" }}
           w="auto"
         />
       </Link>
