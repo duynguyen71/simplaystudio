@@ -40,7 +40,7 @@ export default function WithAction() {
     >
       <Link as={RouterLink} to="/" aria-label="Simplay Studio home" py={1}>
         <Image
-          src={`${PUBLIC_IMAGE_URL}/simplay-logo.webp`}
+          src={`${PUBLIC_IMAGE_URL}/simplay-logo.svg`}
           alt="Simplay Studio"
           htmlWidth="936"
           htmlHeight="214"
