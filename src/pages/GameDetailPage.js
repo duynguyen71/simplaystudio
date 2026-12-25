@@ -111,13 +111,13 @@ const GameDetailPage = () => {
             <Box height={"100%"} />
             <Button
               onClick={() =>
-                isAppleProduct
+                isAppleProduct()
                   ? window.open(game.platform.ios.link)
                   : window.open(game.platform.android.link)
               }
               bg={"red.400"}
             >
-              Dowload now
+              Download now
             </Button>
           </VStack>
           {/* End of Game Download */}

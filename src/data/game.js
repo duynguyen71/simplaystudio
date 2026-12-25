@@ -56,7 +56,7 @@ const games = [
     },
   },
   {
-    name: "Daisy Duck",
+    name: "Desktop Daisy Duck",
     shortDescription: "A cozy desktop companion game: a duck farm that lives on your desktop.",
     bio: "Ducks wander over your windows, crowd round their seed buckets like blooming daisies and lay eggs. Collect them, hatch rare gold and rainbow ducklings, and chase the night fox away while you work.",
     thumb: "daisy-duck-icon.png",
@@ -142,18 +142,9 @@ const games = [
     bio: "Want to walk around the town, fire it up, and share the excitement with friends? Want to set up your own firework show collaboratively? Everything you need about fireworks is in this Fireworks Play game, now with multiplayer functionality!",
     description: <FireworkDescription />,
     image: "/fireworks512.jpg",
-    video: "/FWplay.MP4",
     thumb: "fwplay.jpg",
-    images: [
-      "/fwplay/v1.PNG",
-      "/fwplay/v1-1.PNG",
-      "/fwplay/v1-2.PNG",
-      "/fwplay/v1-3.PNG",
-      "/fwplay/v1-4.PNG",
-      "/fwplay/v1-5.PNG",
-      "/fwplay/v1-6.PNG",
-    ],
-    videos: ["/FWplay.MP4"],
+    images: [],
+    videos: [],
     platform: {
       ios: {
         link: "itms-apps://itunes.apple.com/app/id1582752606",
@@ -191,7 +182,7 @@ const games = [
     thumb: "knifegame.jpg",
     image: "knifegame.png",
     images: [],
-    videos: ["/knifegame1.mp4", "/knifegame2.mp4", "/knifegame3.mp4"],
+    videos: [],
     platform: {
       ios: {
         link: "itms-apps://itunes.apple.com/app/id1508878493",
@@ -213,7 +204,7 @@ const games = [
     thumb: "basketball.jpg",
     image: "basketball.png",
     images: ["/basketball/basketball.jpg"],
-    videos: ["/basketball1.mp4", "/basketball2.mp4", "/basketball3.mp4"],
+    videos: [],
     platform: {
       ios: {
         link: "itms-apps://itunes.apple.com/app/id1473843389",
