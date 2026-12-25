@@ -20,6 +20,14 @@ const setMeta = (attr, key, value) => {
   tag.setAttribute("content", value);
 };
 
+const setNoindex = (hidden) => {
+  if (hidden) {
+    setMeta("name", "robots", "noindex");
+    return;
+  }
+  document.head.querySelector('meta[name="robots"]')?.remove();
+};
+
 const setCanonical = (href) => {
   let link = document.head.querySelector('link[rel="canonical"]');
   if (!link) {
@@ -43,6 +51,7 @@ const useSeo = () => {
 
     document.title = page.title;
     setMeta("name", "description", page.description);
+    setNoindex(page.hidden);
     setCanonical(url);
     setMeta("property", "og:title", page.title);
     setMeta("property", "og:description", page.description);
