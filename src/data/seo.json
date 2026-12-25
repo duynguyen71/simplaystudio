@@ -92,6 +92,7 @@
       "hidden": true
     },
     "/games/Fireworks_Play": {
+      "hidden": true,
       "title": "Fireworks Play – 3D Fireworks Game for iOS and Android",
       "description": "Play Fireworks Play, a realistic 3D fireworks game for iOS and Android. Build custom fireworks shows, explore the town and enjoy multiplayer with friends.",
       "image": "https://simplaystudio.com/images/fireworks512.jpg",
@@ -114,6 +115,7 @@
       }
     },
     "/games/Knife_Game": {
+      "hidden": true,
       "title": "Knife Game – Finger Stabbing Arcade Game for iOS and Android",
       "description": "Try Knife Game, a digital finger-stabbing arcade game for iOS and Android from Simplay Studio. Get the official download links. Do not try it in real life.",
       "image": "https://simplaystudio.com/images/knifegame.png",
@@ -135,6 +137,7 @@
       }
     },
     "/games/Basketball": {
+      "hidden": true,
       "title": "Basketball – Free Arcade Basketball Game for iOS and Android",
       "description": "Play Basketball, a free arcade basketball game for iOS and Android from Simplay Studio with realistic physics, graphics and sound. Get the store links.",
       "image": "https://simplaystudio.com/images/basketball.png",
